@@ -1,0 +1,27 @@
+# Unity
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]serSettings/
+
+# Android
+*.apk
+*.aab
+
+# CMake
+cpp-plugin/build/
+CMakeCache.txt
+CMakeFiles/
+
+# VS / VSCode
+.vs/
+.vscode/ipch/
+*.user
+*.suo
+
+# OS
+.DS_Store
+Thumbs.db
